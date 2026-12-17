@@ -3,7 +3,7 @@
 <span class="author">{{ . }}</span>
 {{ end }}
 {{ $date := "" }}
-{{ if .Params.date }}
+{{ if .Date }}
 {{ $date = .Date.Format "2006-01-02" }}
 {{ else }}
 {{ with .Lastmod }}
